@@ -3,7 +3,7 @@
 Die Blog App ist eine moderne Webanwendung, mit der Nutzer Blogs erstellen, bearbeiten, liken und kommentieren können. Die App ist responsiv gestaltet und bietet eine einfache sowie intuitive Benutzererfahrung.
 
 - **Live-Demo:** https://blog-app-murex-two.vercel.app
-- **Backend (Node.js / Express / MongoDB):** https://github.com/MuzafferKocak/MyBlogApi
+- **Backend (Node.js / Express / MongoDB):** im Ordner [`backend/`](../backend) dieses Repositorys
 
 ## Features
 
@@ -28,8 +28,8 @@ Die Blog App ist eine moderne Webanwendung, mit der Nutzer Blogs erstellen, bear
 ### 1. Repository klonen
 
 ```bash
-git clone https://github.com/muzafferkocak/milestone-blog-app.git
-cd milestone-blog-app
+git clone https://github.com/MuzafferKocak/blog-app.git
+cd blog-app/frontend
 ```
 
 ### 2. Abhängigkeiten installieren
